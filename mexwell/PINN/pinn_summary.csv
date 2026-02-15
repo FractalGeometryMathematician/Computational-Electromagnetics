@@ -1,0 +1,2 @@
+train_radii,test_radii,epochs,lambda_phys,train_time_s,inference_time_s,memory_mb,L2_vs_MIE_radius1,MSE_vs_MIE_radius1
+"[0.6, 0.8, 1.0, 1.2, 1.4]","[0.6, 0.8, 1.0, 1.2, 1.4]",1200,0.001,14.932434558868408,0.0005276203155517578,686.391296,0.4096222863880693,0.018593755894319188
